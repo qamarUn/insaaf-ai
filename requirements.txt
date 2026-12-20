@@ -1,0 +1,3 @@
+# Python 3.12 recommended. Only two direct dependencies are needed.
+streamlit==1.68.0
+groq==1.7.0
